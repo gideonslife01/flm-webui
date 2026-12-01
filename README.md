@@ -13,6 +13,7 @@ https://freelifemakers.org/wordpress
 - Hamburger + Slide Menu
 - Hamburger + Fullscreen Menu
 - Tab Menu
+- Bottom Sheet Menu
 - cards - Blog card
 - cards - Product card
 - cards - Media card
