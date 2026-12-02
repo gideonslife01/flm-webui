@@ -25,3 +25,4 @@ https://freelifemakers.org/wordpress
 - cards - Recommendation card
 - cards - Hover card
 - Check Box
+- Image Slider

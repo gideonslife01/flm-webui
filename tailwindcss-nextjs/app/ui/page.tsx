@@ -10,6 +10,7 @@ export default function UIPage() {
         <a href="/dropdown" target="_blank">Dropdown</a>
         <a href="/form-tailwind" target="_blank">Form</a>
         <a href="/checkbox" target="_blank">Check Box</a>
+        <a href="/imageslider" target="_blank">Image Slider</a>
 
         <label className="font-bold"> - Navigation</label>
         <a href="/megamenu" target="_blank">Mega Menu</a>
