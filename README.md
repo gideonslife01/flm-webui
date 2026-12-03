@@ -1,6 +1,6 @@
 ✅ #web-ui
 
-https://freelifemakers.org/wordpress
+https://ws.freelifemakers.org/
 
 1)tailwiin+nextjs1
 - UI Library List
