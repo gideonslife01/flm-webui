@@ -27,4 +27,3 @@ https://ws.freelifemakers.org/
 - Check Box
 - Radio button
 - Image Slider
-- Dialog
