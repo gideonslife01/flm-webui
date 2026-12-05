@@ -28,3 +28,4 @@ https://ws.freelifemakers.org/
 - Radio button
 - Image Slider
 - Dialog
+- Toast
