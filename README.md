@@ -29,3 +29,4 @@ https://ws.freelifemakers.org/
 - Image Slider
 - Dialog
 - Toast
+- Accordion(FAQ)
