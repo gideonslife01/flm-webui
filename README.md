@@ -30,3 +30,4 @@ https://ws.freelifemakers.org/
 - Dialog
 - Toast
 - Accordion(FAQ)
+- Skeleton
