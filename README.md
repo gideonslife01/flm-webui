@@ -31,3 +31,4 @@ https://ws.freelifemakers.org/
 - Toast
 - Accordion(FAQ)
 - Skeleton
+- Spinner

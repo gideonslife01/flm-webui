@@ -13,6 +13,9 @@ export default function UIPage() {
         <a href="/imageslider" target="_blank">Image Slider</a>
         <a href="/dialog" target="_blank">Dialog</a>
         <a href="/toast" target="_blank">Toast</a>
+        <a href="/accordion" target="_blank">Accordion</a>
+        <a href="/skeleton" target="_blank">Skeleton</a>
+        <a href="/spinner" target="_blank">Spinner</a>
 
         <label className="font-bold"> - Navigation</label>
         <a href="/megamenu" target="_blank">Mega Menu</a>
