@@ -16,6 +16,7 @@ export default function UIPage() {
         <a href="/accordion" target="_blank">Accordion</a>
         <a href="/skeleton" target="_blank">Skeleton</a>
         <a href="/spinner" target="_blank">Spinner</a>
+        <a href="/progressbar" target="_blank">Progress Bar</a>
 
         <label className="font-bold"> - Navigation</label>
         <a href="/megamenu" target="_blank">Mega Menu</a>
