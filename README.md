@@ -32,3 +32,5 @@ https://ws.freelifemakers.org/
 - Accordion(FAQ)
 - Skeleton
 - Spinner
+- Progress Bar 
+
