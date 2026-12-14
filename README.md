@@ -14,6 +14,7 @@ https://ws.freelifemakers.org/
 - Hamburger + Fullscreen Menu
 - Tab Menu
 - Bottom Sheet Menu
+- Double Header Nav Menu
 - cards - Blog card
 - cards - Product card
 - cards - Media card
