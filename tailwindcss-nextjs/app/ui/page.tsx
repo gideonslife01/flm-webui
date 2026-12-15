@@ -37,6 +37,11 @@ export default function UIPage() {
         <a href="/cards/recommendationcard" target="_blank">Recommendation Card</a>
         <a href="/cards/servicecard" target="_blank">Service Card</a>
         <a href="/cards/widgetcard" target="_blank">Widget Card</a>
+
+        <label className="font-bold"> - Demo website</label>
+        <a href="/pages/main/website1" target="_blank">website1</a>
+        <a href="/pages/main/website2" target="_blank">website2(MainLayout)</a>
+
       </div>
     </main>
   )
