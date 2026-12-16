@@ -36,4 +36,5 @@ https://ws.freelifemakers.org/
 - Progress Bar 
 - Demo Website1
 - Demo Website2 + MainLayout + Sections
+- Demo Website3 + SidebarLayout + Sections
 

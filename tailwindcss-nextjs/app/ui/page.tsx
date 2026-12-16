@@ -41,7 +41,7 @@ export default function UIPage() {
         <label className="font-bold"> - Demo website</label>
         <a href="/pages/main/website1" target="_blank">website1</a>
         <a href="/pages/main/website2" target="_blank">website2(MainLayout)</a>
-
+        <a href="/pages/main/website3" target="_blank">website3(SidebarLayout)</a>
       </div>
     </main>
   )
