@@ -5,7 +5,7 @@ import { SidebarMenu } from '@/app/ui/_components/navigation/SidebarMenu'
 import { MediaSection } from '@/app/ui/_components/sections/MediaSection'
 import { EventSection } from '@/app/ui/_components/sections/EventSection'
 
-export default function DashboardPage() {
+export default function Website() {
   return (
     <SidebarLayout
       sidebar={<SidebarMenu />} // 좌측에 고정될 메뉴 / Menu to be fixed on the left side
