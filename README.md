@@ -38,3 +38,4 @@ https://ws.freelifemakers.org/
 - Demo Website2 + MainLayout + Sections
 - Demo Website3 + SidebarLayout + Sections
 - Demo Website4 + RSidebarLayout + Sections
+- Demo Website5 + CenteredLayout + Sections
