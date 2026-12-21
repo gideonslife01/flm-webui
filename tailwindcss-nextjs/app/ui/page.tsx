@@ -42,6 +42,7 @@ export default function UIPage() {
         <a href="/pages/main/website1" target="_blank">website1</a>
         <a href="/pages/main/website2" target="_blank">website2(MainLayout)</a>
         <a href="/pages/main/website3" target="_blank">website3(SidebarLayout)</a>
+        <a href="/pages/main/website6" target="_blank">website6(MosaicLayout)</a>
       </div>
     </main>
   )
