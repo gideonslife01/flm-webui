@@ -26,6 +26,7 @@ export default function UIPage() {
         <a href="/hamburger-fullscreen" target="_blank">Hanburger Fullscreen Menu</a>
         <a href="/bottom-sheet" target="_blank">Bottom Sheet Menu</a>
         <a href="/double-header-nav" target="_blank">Double Header Navigation Menu</a>
+        <a href="/bottomnavmenu" target="_blank">Bottom Navigation Menu</a>
 
         <label className="font-bold"> - Card</label>
         <a href="/cards/blogcard" target="_blank">Blog Card</a>

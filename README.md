@@ -15,6 +15,7 @@ https://ws.freelifemakers.org/
 - Tab Menu
 - Bottom Sheet Menu
 - Double Header Nav Menu
+- BottomNav Menu
 - cards - Blog card
 - cards - Product card
 - cards - Media card
