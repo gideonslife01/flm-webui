@@ -36,6 +36,7 @@ https://ws.freelifemakers.org/
 - Spinner
 - Progress Bar 
 - Avatar
+- Data table
 - Demo Website1
 - Demo Website2 + MainLayout + Sections
 - Demo Website3 + SidebarLayout + Sections
