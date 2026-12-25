@@ -37,6 +37,7 @@ https://ws.freelifemakers.org/
 - Progress Bar 
 - Avatar
 - Data table
+- Tabs
 - Demo Website1
 - Demo Website2 + MainLayout + Sections
 - Demo Website3 + SidebarLayout + Sections
