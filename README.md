@@ -38,6 +38,7 @@ https://ws.freelifemakers.org/
 - Avatar
 - Data table
 - Tabs
+- Switch
 - Demo Website1
 - Demo Website2 + MainLayout + Sections
 - Demo Website3 + SidebarLayout + Sections

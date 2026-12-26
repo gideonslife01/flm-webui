@@ -20,7 +20,8 @@ export default function UIPage() {
         <a href="/avatar" target="_blank">Avatar</a>
         <a href="/datatable" target="_blank">Datatable</a>
         <a href="/tabs" target="_blank">Tabs</a>
-
+        <a href="/switch" target="_blank">Switch</a>
+        
         <label className="font-bold"> - Navigation</label>
         <a href="/megamenu" target="_blank">Mega Menu</a>
         <a href="/tabmenu" target="_blank">Tab Menu</a>
