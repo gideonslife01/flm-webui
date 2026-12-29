@@ -40,6 +40,7 @@ https://ws.freelifemakers.org/
 - Tabs
 - Switch
 - MenuBar
+- Sidebar
 - Demo Website1
 - Demo Website2 + MainLayout + Sections
 - Demo Website3 + SidebarLayout + Sections
