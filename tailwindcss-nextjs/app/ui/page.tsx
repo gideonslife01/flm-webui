@@ -22,6 +22,8 @@ export default function UIPage() {
         <a href="/tabs" target="_blank">Tabs</a>
         <a href="/switch" target="_blank">Switch</a>
         <a href="/menubar" target="_blank">Menubar</a>
+        <a href="/sidebar" target="_blank">Sidebar</a>
+        <a href="/toggle" target="_blank">Toggle</a>
         
         <label className="font-bold"> - Navigation</label>
         <a href="/megamenu" target="_blank">Mega Menu</a>

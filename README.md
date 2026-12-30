@@ -41,6 +41,7 @@ https://ws.freelifemakers.org/
 - Switch
 - MenuBar
 - Sidebar
+- Toggle
 - Demo Website1
 - Demo Website2 + MainLayout + Sections
 - Demo Website3 + SidebarLayout + Sections
